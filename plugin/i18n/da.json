@@ -1,0 +1,6 @@
+{
+  "bar.days": { "one": "%1 dag", "other": "%1 dage" },
+  "bar.nextPayday": "Næste lønningsdag: %1",
+  "bar.today": "Lønningsdag!",
+  "bar.todayTooltip": "Lønningsdag i dag! Næste: %1"
+}

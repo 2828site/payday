@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "eric.payday",
+  "name": "Payday",
+  "version": "1.0.0",
+  "author": "Eric",
+  "license": "MIT",
+  "description": "Shows how many days remain until payday in the bar, using the Payday app's setting.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Payday countdown",
+    "description": "Days until payday; click to open Payday",
+    "category": "Info",
+    "aliases": [
+      "payday",
+      "salary",
+      "countdown"
+    ],
+    "allowMultiple": false,
+    "defaultSection": "centerEnd"
+  }
+}

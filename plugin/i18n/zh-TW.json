@@ -1,0 +1,6 @@
+{
+  "bar.days": { "other": "%1 天" },
+  "bar.nextPayday": "下次出糧：%1",
+  "bar.today": "今日出糧",
+  "bar.todayTooltip": "今日出糧！下次出糧：%1"
+}

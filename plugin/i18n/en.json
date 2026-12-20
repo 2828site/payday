@@ -1,0 +1,6 @@
+{
+  "bar.days": { "one": "%1 day", "other": "%1 days" },
+  "bar.nextPayday": "Next payday: %1",
+  "bar.today": "Payday!",
+  "bar.todayTooltip": "Today is payday! Next: %1"
+}
