@@ -19,6 +19,9 @@ ApplicationWindow {
     Material.foreground: theme.foreground
 
     readonly property bool rightToLeft: Qt.application.layoutDirection === Qt.RightToLeft
+    // Chinese reads better in a regular weight on the main page; Latin scripts keep their bold display.
+    readonly property bool chinese: translator.language.indexOf("zh") === 0
+    readonly property int displayWeight: chinese ? Font.Normal : Font.Bold
     // Single-key shortcuts are off while the payday dialog has the keyboard.
     readonly property bool typing: dayDialog.opened
 
@@ -86,7 +89,7 @@ ApplicationWindow {
                         text: qsTr("Payday countdown")
                         color: theme.accent
                         font.pixelSize: 16
-                        font.bold: true
+                        font.weight: win.displayWeight
                         elide: Text.ElideRight
                     }
 
@@ -119,7 +122,7 @@ ApplicationWindow {
                                             : qsTr("%Ln days to go", "", backend.daysLeft)
                     color: theme.accent
                     font.pixelSize: 100
-                    font.bold: true
+                    font.weight: win.displayWeight
                     fontSizeMode: Text.HorizontalFit
                     minimumPixelSize: 38
                     wrapMode: Text.NoWrap
@@ -159,7 +162,7 @@ ApplicationWindow {
                     text: qsTr("Set payday")
                     highlighted: true
                     font.pixelSize: 15
-                    font.bold: true
+                    font.weight: win.displayWeight
                     Material.roundedScale: theme.radius
                     focusPolicy: Qt.NoFocus
                     onClicked: dayDialog.open()
