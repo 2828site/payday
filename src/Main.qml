@@ -22,6 +22,20 @@ ApplicationWindow {
     // Chinese reads better in a regular weight on the main page; Latin scripts keep their bold display.
     readonly property bool chinese: translator.language.indexOf("zh") === 0
     readonly property int displayWeight: chinese ? Font.Normal : Font.Bold
+    readonly property var encouragementPhrases: [
+        qsTr("Your hard work is adding up. Payday is on its way."),
+        qsTr("One day closer. Keep going — you're doing great!"),
+        qsTr("You've earned this payday. Hang in there!"),
+        qsTr("Good things are coming your way. Stay positive!"),
+        qsTr("Take it one day at a time. You've got this!"),
+        qsTr("Your effort today is your reward tomorrow."),
+        qsTr("Almost there — be proud of how far you've come."),
+        qsTr("Every day you show up counts. Keep shining!"),
+        qsTr("Breathe, smile, and keep going. Payday is getting closer."),
+        qsTr("You're doing better than you think. Keep it up!"),
+        qsTr("Small steps every day add up to big wins. Keep going!"),
+        qsTr("A little patience, a little joy — payday will be here soon.")
+    ]
     // Single-key shortcuts are off while the payday dialog has the keyboard.
     readonly property bool typing: dayDialog.opened
 
@@ -48,6 +62,11 @@ ApplicationWindow {
         sequence: "P"
         enabled: !win.typing && !help.opened
         onActivated: dayDialog.open()
+    }
+    Shortcut {
+        sequence: "R"
+        enabled: !win.typing && !help.opened
+        onActivated: backend.nextEncouragement()
     }
     Shortcut {
         sequence: "Space"
@@ -151,6 +170,27 @@ ApplicationWindow {
                     font.pixelSize: 14
                 }
 
+                Label {
+                    id: encouragement
+                    objectName: "encouragement"
+                    Layout.fillWidth: true
+                    Layout.topMargin: 2
+                    horizontalAlignment: Text.AlignHCenter
+                    wrapMode: Text.Wrap
+                    text: win.encouragementPhrases[backend.encouragementIndex % win.encouragementPhrases.length]
+                    color: theme.foreground
+                    opacity: encouragementHover.hovered ? 1.0 : 0.82
+                    font.pixelSize: 15
+
+                    HoverHandler {
+                        id: encouragementHover
+                        cursorShape: Qt.PointingHandCursor
+                    }
+                    TapHandler {
+                        onTapped: backend.nextEncouragement()
+                    }
+                }
+
                 Item { Layout.fillHeight: true }
 
                 Button {
@@ -221,6 +261,7 @@ ApplicationWindow {
             Repeater {
                 model: [
                     { keys: "Space / P", action: qsTr("Set payday") },
+                    { keys: "R", action: qsTr("Another encouraging line") },
                     { keys: "?", action: qsTr("Show or hide the shortcuts") },
                     { keys: "Q", action: qsTr("Quit") }
                 ]

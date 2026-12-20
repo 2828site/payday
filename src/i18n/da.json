@@ -1,11 +1,18 @@
 {
   "%Ln days to go": { "one": "%Ln dag tilbage", "other": "%Ln dage tilbage" },
+  "A little patience, a little joy — payday will be here soon.": "Lidt tålmodighed, lidt glæde — lønningsdagen er snart her.",
+  "Almost there — be proud of how far you've come.": "Næsten der — vær stolt af, hvor langt du er nået.",
+  "Another encouraging line": "Endnu en opmuntrende linje",
+  "Breathe, smile, and keep going. Payday is getting closer.": "Træk vejret, smil og bliv ved. Lønningsdagen kommer tættere på.",
   "Cancel": "Annuller",
   "Could not create %1.": "Kunne ikke oprette %1.",
   "Day %1 every month": "Den %1. hver måned",
   "Enter a day from 1 to 31.": "Indtast en dag fra 1 til 31.",
+  "Every day you show up counts. Keep shining!": "Hver dag, du møder op, tæller. Bliv ved med at skinne!",
+  "Good things are coming your way. Stay positive!": "Gode ting er på vej til dig. Bliv positiv!",
   "If a month is shorter than this day, payday falls on its last day.": "Hvis en måned er kortere end denne dag, falder lønnen på månedens sidste dag.",
   "Next payday: %1": "Næste lønningsdag: %1",
+  "One day closer. Keep going — you're doing great!": "Én dag tættere på. Bliv ved — du gør det godt!",
   "Payday": "Lønningsdag",
   "Payday countdown": "Nedtælling til lønningsdag",
   "Payday must be between 1 and 31.": "Lønningsdagen skal være mellem 1 og 31.",
@@ -15,7 +22,13 @@
   "Set payday": "Indstil lønningsdag",
   "Shortcuts": "Genveje",
   "Show or hide the shortcuts": "Vis eller skjul genvejene",
+  "Small steps every day add up to big wins. Keep going!": "Små skridt hver dag bliver til store sejre. Bliv ved!",
+  "Take it one day at a time. You've got this!": "Tag én dag ad gangen. Du kan godt!",
   "That month has no day %1, so payday falls on its last day.": "Måneden har ikke den %1., så lønnen falder på månedens sidste dag.",
   "Today is payday!": "Lønningsdag!",
-  "Which day of the month do you get paid?": "Hvilken dag i måneden får du løn?"
+  "Which day of the month do you get paid?": "Hvilken dag i måneden får du løn?",
+  "You're doing better than you think. Keep it up!": "Du klarer det bedre, end du tror. Bliv ved!",
+  "You've earned this payday. Hang in there!": "Du har fortjent denne lønningsdag. Hold ud!",
+  "Your effort today is your reward tomorrow.": "Din indsats i dag er din belønning i morgen.",
+  "Your hard work is adding up. Payday is on its way.": "Dit hårde arbejde samler sig op. Lønningsdagen er på vej."
 }

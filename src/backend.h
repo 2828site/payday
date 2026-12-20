@@ -14,6 +14,8 @@ class Backend : public QObject {
     Q_PROPERTY(QDate upcomingPayday READ upcomingPayday NOTIFY stateChanged)
     Q_PROPERTY(bool upcomingClamped READ upcomingClamped NOTIFY stateChanged)
     Q_PROPERTY(QString saveError READ saveError NOTIFY saveErrorChanged)
+    Q_PROPERTY(int encouragementIndex READ encouragementIndex NOTIFY encouragementChanged)
+    Q_PROPERTY(int encouragementCount READ encouragementCount CONSTANT)
 
 public:
     // An empty path uses ~/.config/payday/config.json. A valid `today` freezes
@@ -26,13 +28,17 @@ public:
     QDate upcomingPayday() const { return m_upcomingPayday; }
     bool upcomingClamped() const { return m_upcomingClamped; }
     QString saveError() const { return m_saveError; }
+    int encouragementIndex() const { return m_encouragementIndex; }
+    int encouragementCount() const { return kEncouragementCount; }
 
     Q_INVOKABLE bool setPayday(int day);
     Q_INVOKABLE void refresh();
+    Q_INVOKABLE void nextEncouragement();
 
 signals:
     void stateChanged();
     void saveErrorChanged();
+    void encouragementChanged();
 
 private:
     QDate today() const;
@@ -40,6 +46,9 @@ private:
     void recompute();
     void scheduleMidnight();
     bool fail(const QString &error);
+
+    // Keep in sync with the phrases bound in Main.qml.
+    static constexpr int kEncouragementCount = 12;
 
     QString m_configPath;
     QDate m_fixedToday;
@@ -50,4 +59,5 @@ private:
     QDate m_upcomingPayday;
     bool m_upcomingClamped = false;
     QString m_saveError;
+    int m_encouragementIndex = 0;
 };

@@ -5,6 +5,7 @@
 #include <QFileInfo>
 #include <QJsonDocument>
 #include <QJsonObject>
+#include <QRandomGenerator>
 #include <QSaveFile>
 #include <QStandardPaths>
 #include <limits>
@@ -31,6 +32,7 @@ Backend::Backend(const QString &configPath, const QDate &today, QObject *parent)
     load();
     recompute();
     scheduleMidnight();
+    m_encouragementIndex = static_cast<int>(QRandomGenerator::global()->bounded(kEncouragementCount));
 }
 
 QDate Backend::today() const {
@@ -134,6 +136,15 @@ void Backend::refresh() {
         emit stateChanged();
     }
     scheduleMidnight();
+}
+
+void Backend::nextEncouragement() {
+    if (kEncouragementCount <= 1)
+        return;
+    // Pick any other line so a click or R always changes the text.
+    const int step = 1 + QRandomGenerator::global()->bounded(kEncouragementCount - 1);
+    m_encouragementIndex = (m_encouragementIndex + step) % kEncouragementCount;
+    emit encouragementChanged();
 }
 
 void Backend::scheduleMidnight() {

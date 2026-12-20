@@ -10,6 +10,7 @@
 #include <QQuickStyle>
 #include <QQuickWindow>
 #include <QRegularExpression>
+#include <QSet>
 #include <QSignalSpy>
 #include <QTemporaryDir>
 #include <QtTest>
@@ -350,6 +351,39 @@ private slots:
         QCOMPARE(read(blocker), QByteArray("keep me"));
     }
 
+    void encouragementStaysInRangeAndAlwaysChanges() {
+        QTemporaryDir dir;
+        Backend backend(dir.path() + "/config.json", QDate(2026, 12, 20));
+        QCOMPARE(backend.encouragementCount(), 12);
+        QVERIFY(backend.encouragementIndex() >= 0);
+        QVERIFY(backend.encouragementIndex() < backend.encouragementCount());
+
+        QSignalSpy spy(&backend, &Backend::encouragementChanged);
+        int previous = backend.encouragementIndex();
+        QSet<int> seen;
+        for (int i = 0; i < 60; ++i) {
+            backend.nextEncouragement();
+            const int current = backend.encouragementIndex();
+            QVERIFY(current >= 0);
+            QVERIFY(current < backend.encouragementCount());
+            QVERIFY(current != previous);
+            seen.insert(current);
+            previous = current;
+        }
+        QVERIFY(seen.size() > 1);
+        QCOMPARE(spy.count(), 60);
+    }
+
+    void encouragementVariesAcrossLaunches() {
+        QTemporaryDir dir;
+        QSet<int> seen;
+        for (int i = 0; i < 40; ++i) {
+            Backend backend(dir.path() + "/config.json", QDate(2026, 12, 20));
+            seen.insert(backend.encouragementIndex());
+        }
+        QVERIFY(seen.size() > 1);
+    }
+
     void themeFallsBack() {
         QTemporaryDir dir;
         Theme theme(dir.path());
@@ -555,6 +589,25 @@ private slots:
         auto *clampedNote = item(window->contentItem(), "clampedNote");
         QVERIFY(clampedNote);
         QVERIFY(!clampedNote->property("visible").toBool());
+
+        auto *encouragement = item(window->contentItem(), "encouragement");
+        QVERIFY(encouragement);
+        QCOMPARE(window->property("encouragementPhrases").toList().size(), app.backend.encouragementCount());
+        QVERIFY(!encouragement->property("text").toString().isEmpty());
+        QVERIFY(window->property("encouragementPhrases").toList().contains(encouragement->property("text")));
+
+        // R draws another line, and so does clicking the line itself.
+        int before = app.backend.encouragementIndex();
+        const QString firstLine = encouragement->property("text").toString();
+        QTest::keyClick(window, Qt::Key_R);
+        QTRY_VERIFY(app.backend.encouragementIndex() != before);
+        QTRY_VERIFY(encouragement->property("text").toString() != firstLine);
+        const QString secondLine = encouragement->property("text").toString();
+        const QPointF lineCenter = encouragement->mapToScene(
+            QPointF(encouragement->width() / 2, encouragement->height() / 2));
+        QTest::mouseClick(window, Qt::LeftButton, Qt::NoModifier, lineCenter.toPoint());
+        QTRY_VERIFY(encouragement->property("text").toString() != secondLine);
+        QVERIFY(window->property("encouragementPhrases").toList().contains(encouragement->property("text")));
 
         auto *help = window->findChild<QObject *>("help");
         QVERIFY(help);

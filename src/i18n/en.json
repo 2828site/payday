@@ -1,11 +1,18 @@
 {
   "%Ln days to go": { "one": "%Ln day to go", "other": "%Ln days to go" },
+  "A little patience, a little joy — payday will be here soon.": "A little patience, a little joy — payday will be here soon.",
+  "Almost there — be proud of how far you've come.": "Almost there — be proud of how far you've come.",
+  "Another encouraging line": "Another encouraging line",
+  "Breathe, smile, and keep going. Payday is getting closer.": "Breathe, smile, and keep going. Payday is getting closer.",
   "Cancel": "Cancel",
   "Could not create %1.": "Could not create %1.",
   "Day %1 every month": "Day %1 every month",
   "Enter a day from 1 to 31.": "Enter a day from 1 to 31.",
+  "Every day you show up counts. Keep shining!": "Every day you show up counts. Keep shining!",
+  "Good things are coming your way. Stay positive!": "Good things are coming your way. Stay positive!",
   "If a month is shorter than this day, payday falls on its last day.": "If a month is shorter than this day, payday falls on its last day.",
   "Next payday: %1": "Next payday: %1",
+  "One day closer. Keep going — you're doing great!": "One day closer. Keep going — you're doing great!",
   "Payday": "Payday",
   "Payday countdown": "Payday countdown",
   "Payday must be between 1 and 31.": "Payday must be between 1 and 31.",
@@ -15,7 +22,13 @@
   "Set payday": "Set payday",
   "Shortcuts": "Shortcuts",
   "Show or hide the shortcuts": "Show or hide the shortcuts",
+  "Small steps every day add up to big wins. Keep going!": "Small steps every day add up to big wins. Keep going!",
+  "Take it one day at a time. You've got this!": "Take it one day at a time. You've got this!",
   "That month has no day %1, so payday falls on its last day.": "That month has no day %1, so payday falls on its last day.",
   "Today is payday!": "Today is payday!",
-  "Which day of the month do you get paid?": "Which day of the month do you get paid?"
+  "Which day of the month do you get paid?": "Which day of the month do you get paid?",
+  "You're doing better than you think. Keep it up!": "You're doing better than you think. Keep it up!",
+  "You've earned this payday. Hang in there!": "You've earned this payday. Hang in there!",
+  "Your effort today is your reward tomorrow.": "Your effort today is your reward tomorrow.",
+  "Your hard work is adding up. Payday is on its way.": "Your hard work is adding up. Payday is on its way."
 }

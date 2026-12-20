@@ -1,11 +1,18 @@
 {
   "%Ln days to go": { "other": "還有 %Ln 天" },
+  "A little patience, a little joy — payday will be here soon.": "多一點耐心，多一點好心情，好日子快到了。",
+  "Almost there — be proud of how far you've come.": "快到了，記得為自己走過的路感到驕傲。",
+  "Another encouraging line": "再換一句打氣說話",
+  "Breathe, smile, and keep going. Payday is getting closer.": "深呼吸、笑一笑，繼續前進，出糧日越來越近了。",
   "Cancel": "取消",
   "Could not create %1.": "無法建立 %1。",
   "Day %1 every month": "每月 %1 號",
   "Enter a day from 1 to 31.": "請輸入 1 至 31 之間的日期。",
+  "Every day you show up counts. Keep shining!": "你每一次的堅持都算數，繼續發光！",
+  "Good things are coming your way. Stay positive!": "好事正在路上，保持好心情！",
   "If a month is shorter than this day, payday falls on its last day.": "如果當月沒有這一天，會於月底出糧。",
   "Next payday: %1": "下次出糧：%1",
+  "One day closer. Keep going — you're doing great!": "又近了一天，繼續加油，你做得很棒！",
   "Payday": "出糧倒數",
   "Payday countdown": "出糧倒數",
   "Payday must be between 1 and 31.": "出糧日必須介於 1 至 31 號。",
@@ -15,7 +22,13 @@
   "Set payday": "設定出糧日",
   "Shortcuts": "快捷鍵",
   "Show or hide the shortcuts": "顯示或隱藏快捷鍵",
+  "Small steps every day add up to big wins. Keep going!": "每天一小步，累積成大進步，繼續加油！",
+  "Take it one day at a time. You've got this!": "一步一步來，你一定做得到！",
   "That month has no day %1, so payday falls on its last day.": "該月沒有 %1 號，會於月底出糧。",
   "Today is payday!": "今天出糧！",
-  "Which day of the month do you get paid?": "每月幾號出糧？"
+  "Which day of the month do you get paid?": "每月幾號出糧？",
+  "You're doing better than you think. Keep it up!": "你比自己想像中做得更好，繼續保持！",
+  "You've earned this payday. Hang in there!": "這份薪水是你應得的，再撐一下！",
+  "Your effort today is your reward tomorrow.": "今天的努力，就是明天的收穫。",
+  "Your hard work is adding up. Payday is on its way.": "你的努力正在累積，出糧日不遠了。"
 }
