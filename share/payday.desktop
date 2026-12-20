@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Name=Payday
+Name[zh_TW]=出糧倒數
+Name[da]=Lønningsdag
+Name[ar]=موعد الراتب
+Comment=Count down the days until payday
+Comment[zh_TW]=倒數距離出糧日還有多少天
+Comment[da]=Nedtælling til hvor mange dage der er til lønningsdag
+Comment[ar]=عد الأيام المتبقية حتى موعد الراتب
+Exec=payday
+Icon=payday
+Terminal=false
+Categories=Utility;
+StartupWMClass=payday
+Keywords=salary;wage;countdown;
+Keywords[zh_TW]=出糧;發薪;薪水;倒數;

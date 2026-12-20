@@ -1,0 +1,21 @@
+{
+  "%Ln days to go": { "other": "還有 %Ln 天" },
+  "Cancel": "取消",
+  "Could not create %1.": "無法建立 %1。",
+  "Day %1 every month": "每月 %1 號",
+  "Enter a day from 1 to 31.": "請輸入 1 至 31 之間的日期。",
+  "If a month is shorter than this day, payday falls on its last day.": "如果當月沒有這一天，會於月底出糧。",
+  "Next payday: %1": "下次出糧：%1",
+  "Payday": "出糧倒數",
+  "Payday countdown": "出糧倒數",
+  "Payday must be between 1 and 31.": "出糧日必須介於 1 至 31 號。",
+  "Press ? for shortcuts": "按 ? 查看快捷鍵",
+  "Quit": "結束",
+  "Save": "儲存",
+  "Set payday": "設定出糧日",
+  "Shortcuts": "快捷鍵",
+  "Show or hide the shortcuts": "顯示或隱藏快捷鍵",
+  "That month has no day %1, so payday falls on its last day.": "該月沒有 %1 號，會於月底出糧。",
+  "Today is payday!": "今天出糧！",
+  "Which day of the month do you get paid?": "每月幾號出糧？"
+}

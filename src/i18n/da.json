@@ -1,0 +1,21 @@
+{
+  "%Ln days to go": { "one": "%Ln dag tilbage", "other": "%Ln dage tilbage" },
+  "Cancel": "Annuller",
+  "Could not create %1.": "Kunne ikke oprette %1.",
+  "Day %1 every month": "Den %1. hver måned",
+  "Enter a day from 1 to 31.": "Indtast en dag fra 1 til 31.",
+  "If a month is shorter than this day, payday falls on its last day.": "Hvis en måned er kortere end denne dag, falder lønnen på månedens sidste dag.",
+  "Next payday: %1": "Næste lønningsdag: %1",
+  "Payday": "Lønningsdag",
+  "Payday countdown": "Nedtælling til lønningsdag",
+  "Payday must be between 1 and 31.": "Lønningsdagen skal være mellem 1 og 31.",
+  "Press ? for shortcuts": "Tryk ? for genveje",
+  "Quit": "Afslut",
+  "Save": "Gem",
+  "Set payday": "Indstil lønningsdag",
+  "Shortcuts": "Genveje",
+  "Show or hide the shortcuts": "Vis eller skjul genvejene",
+  "That month has no day %1, so payday falls on its last day.": "Måneden har ikke den %1., så lønnen falder på månedens sidste dag.",
+  "Today is payday!": "Lønningsdag!",
+  "Which day of the month do you get paid?": "Hvilken dag i måneden får du løn?"
+}
