@@ -50,6 +50,10 @@ cmake --install build --prefix ~/.local
 
 Installing makes the app appear in the Omarchy app launcher (Super + Space) as **Payday** / **出糧倒數**.
 
+## License
+
+Payday is released under the [Apache License 2.0](LICENSE). Starter files from the Omarchy app templates remain under the MIT License, as recorded in [NOTICE](NOTICE).
+
 ## Languages
 
 English, Traditional Chinese (`zh-TW`), Danish (`da`), and Arabic (`ar`) ship in `src/i18n/` for the window and `plugin/i18n/` for the bar widget. A missing string falls back to English.
